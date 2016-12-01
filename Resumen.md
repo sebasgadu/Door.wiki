@@ -7,5 +7,5 @@ Los clientes de ENGICOLD y la empresa misma, ven la necesidad de poder abrir la 
 
 La solución que plantea el proyecto es la programación de los periféricos deseados en un Lattice Micro 32, implementado en una FPGA presente en una tarjeta Nexys 4, entonces se desarrolla el proyecto solucionando a los problemas de acceso con la clave, wifi y tarjeta NFC, adicional a ello, se evita el uso del PLC, temporizador y fuente de 24 Voltios, de esta manera se da solución probada a los planteamientos propuestos, que son reducción de costos y flexibilidad de características que se ofrecen al producto.
 
-![Nexys 4 en la cual se implementa el código](https://postimg.org/image/ybf9uo9u9/)
+![](https://s16.postimg.org/ybf9uo9u9/Nexys4_DDR.png)
 

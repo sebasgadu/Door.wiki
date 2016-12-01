@@ -1,7 +1,6 @@
 # Control Automático de Puerta Rápida Enrollable
 ## Resumen
 
-Justify
 El proyecto se desarrolló en la Universidad Nacional de Colombia, en la asignatura de Electrónica Digital 2. La empresa ENGICOLD se encarga de la producción de puertas industriales rápidas enrrollables, las cuales tienen un precio muy elevado de 16'000.000 de pesos a 18'000.000 de pesos importadas, la empresa ENGICOLD las fabrica con precios más económicos desde los 6'000.000 de pesos a 8'000.000 de pesos, utilizando entre los dispositivos para su funcionamiento un PLC, una fuente de 24 Voltios y un temporizador, los tres dispositivos tienen un precio elevado y un funcionamiento que no permite programar dispositivos externos que son necesidades que están teniendo los clientes. 
 
 Los clientes de ENGICOLD y la empresa misma, ven la necesidad de poder abrir la puerta mediante tarjeta NFC, wifi y clave, por lo tanto, se desarrolla este proyecto con el propósito de reducir costos y permitir la modificación de las características mediante las cuales la puerta va a abrir.

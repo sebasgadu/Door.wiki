@@ -6,3 +6,5 @@ El proyecto se desarrolló en la Universidad Nacional de Colombia, en la asignat
 Los clientes de ENGICOLD y la empresa misma, ven la necesidad de poder abrir la puerta mediante tarjeta NFC, wifi y clave, por lo tanto, se desarrolla este proyecto con el propósito de reducir costos y permitir la modificación de las características mediante las cuales la puerta va a abrir.
 
 La solución que plantea el proyecto es la programación de los periféricos deseados en un Lattice Micro 32, implementado en una FPGA presente en una tarjeta Nexys 4, entonces se desarrolla el proyecto solucionando a los problemas de acceso con la clave, wifi y tarjeta NFC, adicional a ello, se evita el uso del PLC, temporizador y fuente de 24 Voltios, de esta manera se da solución probada a los planteamientos propuestos.
+***
+
